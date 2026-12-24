@@ -28,7 +28,9 @@ end)
 
 -- Network Events
 
-RegisterNetEvent('hud:server:GainStress', function(amount)
+---@param amount number
+---@param silent boolean? skip the notification when the caller already shows its own
+RegisterNetEvent('hud:server:GainStress', function(amount, silent)
     if not sharedConfig.stress.enableStress then return end
     if not isValidStressAmount(amount) then return end
 
@@ -50,6 +52,7 @@ RegisterNetEvent('hud:server:GainStress', function(amount)
     end
     player.Functions.SetMetaData('stress', newStress)
     TriggerClientEvent('hud:client:UpdateStress', src, newStress)
+    if silent == true then return end
     exports.qbx_core:Notify(src, locale('notify.stress_gain'), 'inform', 2500, nil, nil, {'#141517', '#ffffff'}, 'brain', '#C53030')
 end)
 
