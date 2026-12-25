@@ -67,14 +67,18 @@ local function loadSettings(settings)
     TriggerEvent('hud:client:LoadMap')
 end
 
+local function applySettings()
+    local hudSettings = GetResourceKvpString('hudSettings')
+    loadSettings(hudSettings and json.decode(hudSettings) or sharedConfig.menu)
+end
+
 local function saveSettings()
     SetResourceKvp('hudSettings', json.encode(sharedConfig.menu))
 end
 
 RegisterNetEvent('QBCore:Client:OnPlayerLoaded', function()
     Wait(2000)
-    local hudSettings = GetResourceKvpString('hudSettings')
-    if hudSettings then loadSettings(json.decode(hudSettings)) end
+    applySettings()
     stress = QBX.PlayerData.metadata.stress
     hunger = QBX.PlayerData.metadata.hunger
     thirst = QBX.PlayerData.metadata.thirst
@@ -84,8 +88,7 @@ end)
 AddEventHandler('onResourceStart', function(resourceName)
     if GetCurrentResourceName() ~= resourceName then return end
     Wait(2000)
-    local hudSettings = GetResourceKvpString('hudSettings')
-    if hudSettings then loadSettings(json.decode(hudSettings)) end
+    if LocalPlayer.state.isLoggedIn then applySettings() end
 end)
 
 -- Callbacks & Events
