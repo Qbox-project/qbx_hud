@@ -260,16 +260,34 @@ RegisterNUICallback('HideMap', function(_, cb)
     cb('ok')
 end)
 
-RegisterNetEvent('hud:client:LoadMap', function()
-    Wait(50)
-    -- Credit to Dalrae for the solve.
+-- Credit to Dalrae for the solve.
+local function getMinimapOffset()
     local defaultAspectRatio = 1920 / 1080 -- Don't change this.
     local resolutionX, resolutionY = GetActiveScreenResolution()
     local aspectRatio = resolutionX / resolutionY
-    local minimapOffset = 0
     if aspectRatio > defaultAspectRatio then
-        minimapOffset = ((defaultAspectRatio-aspectRatio) / 3.6) - 0.008
+        return ((defaultAspectRatio-aspectRatio) / 3.6) - 0.008
     end
+    return 0
+end
+
+local appliedMinimapOffset
+local lastMinimapOffset
+
+-- Waits for two equal readings so that dragging the window border does not reload the map repeatedly
+local function reloadMapOnResolutionChange()
+    local minimapOffset = getMinimapOffset()
+    if appliedMinimapOffset and minimapOffset ~= appliedMinimapOffset and minimapOffset == lastMinimapOffset then
+        appliedMinimapOffset = minimapOffset
+        TriggerEvent('hud:client:LoadMap')
+    end
+    lastMinimapOffset = minimapOffset
+end
+
+RegisterNetEvent('hud:client:LoadMap', function()
+    Wait(50)
+    local minimapOffset = getMinimapOffset()
+    appliedMinimapOffset = minimapOffset
     if sharedConfig.menu.isToggleMapShapeChecked == 'square' then
         lib.requestStreamedTextureDict('squaremap')
         if sharedConfig.menu.isMapNotifChecked then
@@ -608,6 +626,7 @@ CreateThread(function()
             Wait(50)
         end
         if LocalPlayer.state.isLoggedIn then
+            reloadMapOnResolutionChange()
             local show = true
             local weapon = GetSelectedPedWeapon(cache.ped)
             -- Player hud
