@@ -16,5 +16,18 @@
         "access_denied": "Eipä ollut tarpeaksi oikeuksia!",
         "stress_gain": "Stressisi nousee!",
         "stress_removed": "Stressisi on nyt loppunut! Otathan ihan clillisti sit"
+    },
+    "info": {
+        "open_menu": "Avaa valikko"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Tarkista käteisen määrä",
+            "bank": "Tarkista pankkitilin saldo",
+            "dev": "Kehittäjätila päälle/pois"
+        }
     }
 }

@@ -16,5 +16,18 @@
         "access_denied": "Não Estás Autorizado!",
         "stress_gain": "A Sentir-me Mais Stressado(a)!",
         "stress_removed": "A Sentir-me Mais Calmo(a)!"
+    },
+    "info": {
+        "open_menu": "Abrir Menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Ver o teu dinheiro em mão",
+            "bank": "Ver o teu saldo bancário",
+            "dev": "Ativar/Desativar o modo de programador"
+        }
     }
 }

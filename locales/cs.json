@@ -8,8 +8,8 @@
         "loaded_square_map": "Čtvercová mapa byla načtena!",
         "load_circle_map": "Kruhová mapa se načítá...",
         "loaded_circle_map": "Kruhová mapa byla načtena!",
-        "cinematic_on": "Cinematic Mode On!",
-        "cinematic_off": "Cinematic Mode Off!",
+        "cinematic_on": "Filmový režim zapnut!",
+        "cinematic_off": "Filmový režim vypnut!",
         "engine_on": "Motor nastartován!",
         "engine_off": "Motor vypnut!",
         "low_fuel": "Nedostatek paliva!",
@@ -25,8 +25,8 @@
         "bank": "bank",
         "dev": "dev",
         "help": {
-            "cash": "Check Cash Balance",
-            "bank": "Check Bank Balance",
+            "cash": "Zobrazit stav hotovosti",
+            "bank": "Zobrazit zůstatek v bance",
             "dev": "Zapnout/vypnout režim pro vývojáře"
         }
     }
