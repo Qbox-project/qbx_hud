@@ -31,7 +31,7 @@ end)
 ---@param amount number
 ---@param silent boolean? skip the notification when the caller already shows its own
 RegisterNetEvent('hud:server:GainStress', function(amount, silent)
-    if not sharedConfig.stress.enableStress then return end
+    if not sharedConfig.stress?.enableStress then return end
     if not isValidStressAmount(amount) then return end
 
     local src = source
@@ -59,7 +59,7 @@ end)
 ---@param amount number
 ---@param silent boolean? skip the notification when the caller already shows its own
 RegisterNetEvent('hud:server:RelieveStress', function(amount, silent)
-    if not sharedConfig.stress.enableStress then return end
+    if not sharedConfig.stress?.enableStress then return end
     if not isValidStressAmount(amount) then return end
 
     local src = source
