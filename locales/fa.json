@@ -16,5 +16,18 @@
         "access_denied": "Shoma Mojaz Be In Kar Nistid!",
         "stress_gain": "Mizan Estres Dar Hale Afzayesh Ast!",
         "stress_removed": "Mizan Estres Dar Hale Kahesh Ast!"
+    },
+    "info": {
+        "open_menu": "Baz Kardan Menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Didan Mojudi Pul Naghd",
+            "bank": "Didan Mojudi Bank",
+            "dev": "Faal/Gheyre Faal Kardan Halat Developer"
+        }
     }
 }

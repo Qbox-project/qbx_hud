@@ -4,10 +4,10 @@
         "hud_restart": "HUD sa reštartuje!",
         "hud_start": "HUD je zapnutý!",
         "hud_command_info": "Tento príkaz reštartuje tvoje aktuálne HUD nastavenia!",
-        "load_square_map": "Square Map sa načítava...",
-        "loaded_square_map": "Square Map sa načítala!",
-        "load_circle_map": "Circle Map sa načítava...",
-        "loaded_circle_map": "Circle Map sa načítala!",
+        "load_square_map": "Štvorcová mapa sa načítava...",
+        "loaded_square_map": "Štvorcová mapa sa načítala!",
+        "load_circle_map": "Kruhová mapa sa načítava...",
+        "loaded_circle_map": "Kruhová mapa sa načítala!",
         "cinematic_on": "Filmový režim je zapnutý!",
         "cinematic_off": "Filmový režim je vypnutý!",
         "engine_on": "Motor je naštartovaný!",
@@ -16,5 +16,18 @@
         "access_denied": "Nemáš oprávnenie!",
         "stress_gain": "Pocituješ väčší stres!",
         "stress_removed": "Pocituješ uvoľnenie!"
+    },
+    "info": {
+        "open_menu": "Otvoriť menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Zobraziť stav hotovosti",
+            "bank": "Zobraziť zostatok v banke",
+            "dev": "Zapnúť/vypnúť vývojársky režim"
+        }
     }
 }

@@ -16,5 +16,18 @@
         "access_denied": "Non Sei Autorizzato!",
         "stress_gain": "Ti Stai Stressando!",
         "stress_removed": "Ti Stai Rilassando!"
+    },
+    "info": {
+        "open_menu": "Apri Menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Controlla i tuoi contanti",
+            "bank": "Controlla il tuo saldo bancario",
+            "dev": "Attiva/disattiva la modalità sviluppatore"
+        }
     }
 }

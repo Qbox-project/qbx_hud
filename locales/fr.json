@@ -16,5 +16,18 @@
         "access_denied": "Vous n'êtes pas autorisé!",
         "stress_gain": "Vous stressez!",
         "stress_removed": "Vous-vous relaxez!"
+    },
+    "info": {
+        "open_menu": "Ouvrir le menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Voir votre argent liquide",
+            "bank": "Voir votre solde bancaire",
+            "dev": "Activer/Désactiver le mode développeur"
+        }
     }
 }

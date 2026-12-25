@@ -16,5 +16,18 @@
         "access_denied": "Du bist nicht autorisiert!",
         "stress_gain": "Stesslevel steigt!",
         "stress_removed": "Du entspannst gerade!"
+    },
+    "info": {
+        "open_menu": "Menü öffnen"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Bargeldbestand anzeigen",
+            "bank": "Kontostand anzeigen",
+            "dev": "Entwicklermodus ein-/ausschalten"
+        }
     }
 }

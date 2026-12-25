@@ -16,5 +16,18 @@
         "access_denied": "Te pole volitatud!",
         "stress_gain": "Tunnen end rohkem stressis!",
         "stress_removed": "Tunnen end rohkem lõdvestunult!"
+    },
+    "info": {
+        "open_menu": "Ava menüü"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Kontrollige oma sularaha jääki",
+            "bank": "Kontrollige oma pangakonto jääki",
+            "dev": "Arendajarežiimi sisse- ja väljalülitamine"
+        }
     }
 }

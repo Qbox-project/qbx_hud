@@ -16,5 +16,18 @@
         "access_denied": "Du har ikke adgang!",
         "stress_gain": "Du føler dig mere stresset!",
         "stress_removed": "Du føles mere afslappet!"
+    },
+    "info": {
+        "open_menu": "Åbn menu"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Tjek din kontantbeholdning",
+            "bank": "Tjek din banksaldo",
+            "dev": "Slå udviklertilstand til/fra"
+        }
     }
 }

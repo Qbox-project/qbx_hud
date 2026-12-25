@@ -16,5 +16,18 @@
         "access_denied": "Du är inte behörighet att göra detta!",
         "stress_gain": "Känner dig mer stressad!",
         "stress_removed": "Känner dig mer avslappnad!"
+    },
+    "info": {
+        "open_menu": "Öppna meny"
+    },
+    "commands": {
+        "cash": "cash",
+        "bank": "bank",
+        "dev": "dev",
+        "help": {
+            "cash": "Visa dina kontanter",
+            "bank": "Visa ditt banksaldo",
+            "dev": "Slå på/av utvecklarläge"
+        }
     }
 }
