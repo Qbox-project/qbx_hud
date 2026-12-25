@@ -5,8 +5,8 @@ return {
     stress = {
         chance = 0.1, -- Percentage stress chance when shooting (0-1)
         minForShaking = 50, -- Minimum stress level for screen shaking
-        minForSpeeding = 1000, -- Minimum stress level for speeding while buckled
-        minForSpeedingUnbuckled = 50, -- Minimum stress level for speeding while unbuckled
+        minForSpeeding = 1000, -- Minimum speed (MPH or KPH, see useMPH) that causes stress while buckled or on a motorcycle
+        minForSpeedingUnbuckled = 50, -- Minimum speed (MPH or KPH, see useMPH) that causes stress while unbuckled
         whitelistedWeapons = { -- Weapons which don't give stress
             `weapon_petrolcan`,
             `weapon_hazardcan`,

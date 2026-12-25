@@ -796,9 +796,11 @@ RegisterNetEvent('hud:client:OnMoneyChange', function(type, amount, isMinus)
 end)
 
 -- Stress Gain
-if config.stress.enableStress then
+if sharedConfig.stress?.enableStress then
     CreateThread(function() -- Speeding
+        local notified = false
         while true do
+            local speeding = false
             if LocalPlayer.state.isLoggedIn then
                 if cache.vehicle then
                     local vehClass = GetVehicleClass(cache.vehicle)
@@ -809,14 +811,17 @@ if config.stress.enableStress then
                         if vehClass == 8 then
                             stressSpeed = config.stress.minForSpeeding
                         else
-                            stressSpeed = LocalPlayer.state?.seatbelt and config.stress.minForSpeeding or config.stress.minForSpeedingUnbuckled
+                            local buckled = playerState.seatbelt or playerState.harness
+                            stressSpeed = buckled and config.stress.minForSpeeding or config.stress.minForSpeedingUnbuckled
                         end
                         if speed >= stressSpeed then
-                            TriggerServerEvent('hud:server:GainStress', math.random(1, 3))
+                            speeding = true
+                            TriggerServerEvent('hud:server:GainStress', math.random(1, 3), notified)
                         end
                     end
                 end
             end
+            notified = speeding
             Wait(10000)
         end
     end)
