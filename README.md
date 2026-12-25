@@ -43,7 +43,7 @@ Client resources can change the player's stress:
 
 ```lua
 TriggerServerEvent('hud:server:GainStress', amount, silent)
-TriggerServerEvent('hud:server:RelieveStress', amount)
+TriggerServerEvent('hud:server:RelieveStress', amount, silent)
 ```
 
 `amount` must be greater than `0` and at most `100`. Pass `true` as `silent` when your
